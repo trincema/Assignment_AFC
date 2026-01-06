@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Find the Info Icon - Visual Guide</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .page-example {
+            background: white;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .header {
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .info-icon {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #007bff;
+            color: white;
+            text-align: center;
+            line-height: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            margin-left: 10px;
+            cursor: pointer;
+            vertical-align: middle;
+        }
+        .info-icon:hover {
+            background: #0056b3;
+        }
+        h1, h2 {
+            display: inline-block;
+            margin: 0;
+        }
+        .highlight {
+            background: yellow;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+        .instructions {
+            background: #e7f3ff;
+            border-left: 4px solid #007bff;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔍 Visual Guide: Finding the Info Icon ("i") on Weather Shopper</h1>
+    
+    <div class="instructions">
+        <h3>📌 Quick Summary</h3>
+        <p>The info icon appears as a <strong>small circled "i"</strong> next to the main heading on each page. Click it to see the assignment requirements.</p>
+    </div>
+
+    <div class="page-example">
+        <h2>1. Home Page</h2>
+        <div class="header">
+            <h1>Current temperature <span class="info-icon" title="Click for assignment">i</span></h1>
+        </div>
+        <div style="text-align: center; font-size: 48px; margin: 40px 0;">
+            41°C
+        </div>
+        <div style="text-align: center;">
+            <button style="padding: 10px 20px; margin: 10px; background: #007bff; color: white; border: none; border-radius: 4px;">
+                Buy moisturizers
+            </button>
+            <button style="padding: 10px 20px; margin: 10px; background: #007bff; color: white; border: none; border-radius: 4px;">
+                Buy sunscreens
+            </button>
+        </div>
+        <p><strong>Look for:</strong> The <span class="highlight">circled "i"</span> icon right after "Current temperature"</p>
+    </div>
+
+    <div class="page-example">
+        <h2>2. Product Page (Sunscreens / Moisturizers)</h2>
+        <div class="header">
+            <h1>Sunscreens <span class="info-icon" title="Click for assignment">i</span></h1>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 20px;">
+            <div style="border: 1px solid #ddd; padding: 15px; border-radius: 4px;">
+                <h3>Product 1</h3>
+                <p>$50</p>
+                <button>Add</button>
+            </div>
+            <div style="border: 1px solid #ddd; padding: 15px; border-radius: 4px;">
+                <h3>Product 2</h3>
+                <p>$30</p>
+                <button>Add</button>
+            </div>
+            <div style="border: 1px solid #ddd; padding: 15px; border-radius: 4px;">
+                <h3>Product 3</h3>
+                <p>$40</p>
+                <button>Add</button>
+            </div>
+        </div>
+        <p><strong>Look for:</strong> The <span class="highlight">circled "i"</span> icon right after "Sunscreens" or "Moisturizers"</p>
+    </div>
+
+    <div class="page-example">
+        <h2>3. Cart Page</h2>
+        <div class="header">
+            <h1>Cart <span class="info-icon" title="Click for assignment">i</span></h1>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+            <thead>
+                <tr style="background: #f0f0f0;">
+                    <th style="padding: 10px; text-align: left; border: 1px solid #ddd;">Item</th>
+                    <th style="padding: 10px; text-align: left; border: 1px solid #ddd;">Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="padding: 10px; border: 1px solid #ddd;">Product 1</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">$50</td>
+                </tr>
+                <tr>
+                    <td style="padding: 10px; border: 1px solid #ddd;">Product 2</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">$30</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr style="background: #f0f0f0; font-weight: bold;">
+                    <td style="padding: 10px; border: 1px solid #ddd;">Total</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">$80</td>
+                </tr>
+            </tfoot>
+        </table>
+        <p><strong>Look for:</strong> The <span class="highlight">circled "i"</span> icon right after "Cart"</p>
+    </div>
+
+    <div class="instructions">
+        <h3>🔧 How to Find It Using Browser DevTools</h3>
+        <ol>
+            <li>Open the website: <code>https://weathershopper.pythonanywhere.com/</code></li>
+            <li>Press <code>F12</code> to open Developer Tools</li>
+            <li>Click the element selector tool (or press <code>Ctrl+Shift+C</code>)</li>
+            <li>Hover over the page heading - the info icon should be nearby</li>
+            <li>In the Elements panel, search for: <code>info</code> or look for <code>&lt;i&gt;</code> tags</li>
+        </ol>
+    </div>
+
+    <div class="instructions">
+        <h3>💡 What Happens When You Click It</h3>
+        <p>When you click the info icon, a modal/popup appears showing the assignment requirements for that page. This is what the framework automatically reads and parses.</p>
+    </div>
+
+    <div class="instructions">
+        <h3>🧪 Test It Yourself</h3>
+        <p>Run the test in headed mode to see the framework automatically find and click the icon:</p>
+        <code>npx playwright test tests/assignment-based.spec.ts --project=chromium --headed</code>
+    </div>
+
+</body>
+</html>
+
